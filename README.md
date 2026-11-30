@@ -314,3 +314,7 @@ Enterprise customization would require a separately engineered and independently
 Original project research and implementation: **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
 
 Siren is released under the repository's MIT license. Third-party packages, tools, and assets remain subject to their respective licenses and notices. See [LICENSE](LICENSE), [AUTHORS.md](AUTHORS.md), and [CITATION.cff](CITATION.cff).
+
+---
+
+**Ownership certificate:** [ZOP-2026-027](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-027) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
